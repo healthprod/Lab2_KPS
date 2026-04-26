@@ -1,0 +1,1520 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<results>
+  <modules>
+    <module id="3981A09220D91144A64AD2F39D688FF562F35F9D" name="MSTest Test Project.dll" path="MSTest Test Project.dll" block_coverage="98.51" line_coverage="97.40" blocks_covered="199" blocks_not_covered="3" lines_covered="225" lines_partially_covered="1" lines_not_covered="5">
+      <functions>
+        <function id="8276" token="0x6000003" name="Init()" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="13" blocks_not_covered="0" lines_covered="10" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="23" end_line="23" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="24" end_line="24" start_column="13" end_column="33" covered="yes" />
+            <range source_id="1" start_line="26" end_line="26" start_column="13" end_column="80" covered="yes" />
+            <range source_id="1" start_line="27" end_line="27" start_column="13" end_column="77" covered="yes" />
+            <range source_id="1" start_line="29" end_line="29" start_column="13" end_column="51" covered="yes" />
+            <range source_id="1" start_line="31" end_line="31" start_column="13" end_column="66" covered="yes" />
+            <range source_id="1" start_line="32" end_line="32" start_column="13" end_column="68" covered="yes" />
+            <range source_id="1" start_line="33" end_line="33" start_column="13" end_column="63" covered="yes" />
+            <range source_id="1" start_line="34" end_line="34" start_column="13" end_column="70" covered="yes" />
+            <range source_id="1" start_line="35" end_line="35" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8456" token="0x6000004" name="Cleanup()" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="76.92" line_coverage="62.50" blocks_covered="10" blocks_not_covered="3" lines_covered="10" lines_partially_covered="1" lines_not_covered="5">
+          <ranges>
+            <range source_id="1" start_line="39" end_line="39" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="40" end_line="40" start_column="13" end_column="46" covered="yes" />
+            <range source_id="1" start_line="42" end_line="42" start_column="18" end_column="27" covered="yes" />
+            <range source_id="1" start_line="43" end_line="43" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="45" end_line="45" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="46" end_line="46" start_column="21" end_column="46" covered="yes" />
+            <range source_id="1" start_line="47" end_line="47" start_column="21" end_column="22" covered="yes" />
+            <range source_id="1" start_line="48" end_line="48" start_column="25" end_column="46" covered="yes" />
+            <range source_id="1" start_line="49" end_line="49" start_column="21" end_column="22" covered="yes" />
+            <range source_id="1" start_line="51" end_line="51" start_column="21" end_column="27" covered="yes" />
+            <range source_id="1" start_line="53" end_line="53" start_column="17" end_column="36" covered="no" />
+            <range source_id="1" start_line="54" end_line="54" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="55" end_line="55" start_column="21" end_column="56" covered="no" />
+            <range source_id="1" start_line="56" end_line="56" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="57" end_line="57" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="42" end_line="42" start_column="36" end_column="39" covered="no" />
+            <range source_id="1" start_line="42" end_line="42" start_column="29" end_column="34" covered="yes" />
+            <range source_id="1" start_line="58" end_line="58" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8556" token="0x6000005" name="CreateTestDatabase(string)" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="13" blocks_not_covered="0" lines_covered="57" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="61" end_line="61" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="62" end_line="62" start_column="20" end_column="75" covered="yes" />
+            <range source_id="1" start_line="63" end_line="63" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="64" end_line="64" start_column="17" end_column="35" covered="yes" />
+            <range source_id="1" start_line="66" end_line="108" start_column="17" end_column="19" covered="yes" />
+            <range source_id="1" start_line="110" end_line="110" start_column="17" end_column="24" covered="yes" />
+            <range source_id="1" start_line="110" end_line="110" start_column="40" end_column="48" covered="yes" />
+            <range source_id="1" start_line="110" end_line="110" start_column="26" end_column="36" covered="yes" />
+            <range source_id="1" start_line="111" end_line="111" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="112" end_line="112" start_column="28" end_column="64" covered="yes" />
+            <range source_id="1" start_line="113" end_line="113" start_column="21" end_column="22" covered="yes" />
+            <range source_id="1" start_line="114" end_line="114" start_column="25" end_column="47" covered="yes" />
+            <range source_id="1" start_line="115" end_line="115" start_column="25" end_column="47" covered="yes" />
+            <range source_id="1" start_line="116" end_line="116" start_column="21" end_column="22" covered="yes" />
+            <range source_id="1" start_line="117" end_line="117" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="110" end_line="110" start_column="37" end_column="39" covered="yes" />
+            <range source_id="1" start_line="118" end_line="118" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="119" end_line="119" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8744" token="0x6000006" name="AddPerson_ShouldSavePersonToDatabase()" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="25" blocks_not_covered="0" lines_covered="18" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="123" end_line="123" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="125" end_line="132" start_column="13" end_column="15" covered="yes" />
+            <range source_id="1" start_line="135" end_line="135" start_column="13" end_column="50" covered="yes" />
+            <range source_id="1" start_line="136" end_line="136" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="139" end_line="139" start_column="13" end_column="38" covered="yes" />
+            <range source_id="1" start_line="140" end_line="140" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="141" end_line="141" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="142" end_line="142" start_column="13" end_column="45" covered="yes" />
+            <range source_id="1" start_line="143" end_line="143" start_column="13" end_column="54" covered="yes" />
+            <range source_id="1" start_line="144" end_line="144" start_column="13" end_column="57" covered="yes" />
+            <range source_id="1" start_line="145" end_line="145" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9040" token="0x6000007" name="AddTemplate_ShouldSaveTemplateToDatabase()" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="14" blocks_not_covered="0" lines_covered="15" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="149" end_line="149" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="151" end_line="158" start_column="13" end_column="15" covered="yes" />
+            <range source_id="1" start_line="161" end_line="161" start_column="13" end_column="55" covered="yes" />
+            <range source_id="1" start_line="162" end_line="162" start_column="13" end_column="66" covered="yes" />
+            <range source_id="1" start_line="165" end_line="165" start_column="13" end_column="38" covered="yes" />
+            <range source_id="1" start_line="166" end_line="166" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="167" end_line="167" start_column="13" end_column="59" covered="yes" />
+            <range source_id="1" start_line="168" end_line="168" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9224" token="0x6000008" name="GenerateGreeting_ShouldCreateGreeting_WhenTemplateMatches()" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="21" blocks_not_covered="0" lines_covered="21" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="172" end_line="172" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="174" end_line="181" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="183" end_line="190" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="192" end_line="192" start_column="13" end_column="59" covered="yes" />
+            <range source_id="1" start_line="195" end_line="195" start_column="13" end_column="82" covered="yes" />
+            <range source_id="1" start_line="198" end_line="198" start_column="13" end_column="85" covered="yes" />
+            <range source_id="1" start_line="199" end_line="199" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9456" token="0x6000009" name="GenerateGreeting_ShouldNotReuseSameGreetingForSamePerson()" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="23" blocks_not_covered="0" lines_covered="23" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="203" end_line="203" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="205" end_line="212" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="214" end_line="221" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="223" end_line="223" start_column="13" end_column="59" covered="yes" />
+            <range source_id="1" start_line="226" end_line="226" start_column="13" end_column="89" covered="yes" />
+            <range source_id="1" start_line="227" end_line="227" start_column="13" end_column="90" covered="yes" />
+            <range source_id="1" start_line="230" end_line="230" start_column="13" end_column="84" covered="yes" />
+            <range source_id="1" start_line="231" end_line="231" start_column="13" end_column="108" covered="yes" />
+            <range source_id="1" start_line="232" end_line="232" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9732" token="0x600000a" name="GenerateGreeting_ShouldNotUseSameGreetingForFriends()" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="40" blocks_not_covered="0" lines_covered="35" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="236" end_line="236" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="238" end_line="245" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="247" end_line="254" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="256" end_line="256" start_column="13" end_column="57" covered="yes" />
+            <range source_id="1" start_line="257" end_line="257" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="258" end_line="258" start_column="13" end_column="43" covered="yes" />
+            <range source_id="1" start_line="260" end_line="267" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="269" end_line="269" start_column="13" end_column="59" covered="yes" />
+            <range source_id="1" start_line="270" end_line="270" start_column="13" end_column="60" covered="yes" />
+            <range source_id="1" start_line="273" end_line="273" start_column="13" end_column="86" covered="yes" />
+            <range source_id="1" start_line="274" end_line="274" start_column="13" end_column="86" covered="yes" />
+            <range source_id="1" start_line="277" end_line="277" start_column="13" end_column="71" covered="yes" />
+            <range source_id="1" start_line="278" end_line="278" start_column="13" end_column="103" covered="yes" />
+            <range source_id="1" start_line="279" end_line="279" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="10164" token="0x600000b" name="GenerateGreeting_ShouldReturnError_WhenNoTemplateExists()" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="14" blocks_not_covered="0" lines_covered="13" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="283" end_line="283" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="285" end_line="292" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="294" end_line="294" start_column="13" end_column="59" covered="yes" />
+            <range source_id="1" start_line="297" end_line="297" start_column="13" end_column="82" covered="yes" />
+            <range source_id="1" start_line="300" end_line="300" start_column="13" end_column="100" covered="yes" />
+            <range source_id="1" start_line="301" end_line="301" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="10324" token="0x600000c" name="History_ShouldContainRecord_AfterGreetingGeneration()" namespace="GreetingConsoleAppTests" type_name="GreetingSystemTests" block_coverage="100.00" line_coverage="100.00" blocks_covered="26" blocks_not_covered="0" lines_covered="23" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="305" end_line="305" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="307" end_line="314" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="316" end_line="323" start_column="13" end_column="16" covered="yes" />
+            <range source_id="1" start_line="325" end_line="325" start_column="13" end_column="59" covered="yes" />
+            <range source_id="1" start_line="328" end_line="328" start_column="13" end_column="66" covered="yes" />
+            <range source_id="1" start_line="329" end_line="329" start_column="13" end_column="83" covered="yes" />
+            <range source_id="1" start_line="332" end_line="332" start_column="13" end_column="47" covered="yes" />
+            <range source_id="1" start_line="333" end_line="333" start_column="13" end_column="68" covered="yes" />
+            <range source_id="1" start_line="334" end_line="334" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+      </functions>
+      <source_files>
+        <source_file id="1" path="Z:\Desktop\УЧЕБА\miet\КВыполнению\Долги\Конструирование программного обеспечения\MSTest Test Project\MSTest Test Project\Program.cs" checksum_type="SHA256" checksum="89D18FD107E29F651066B95F170210A09F5CB300D2B6F77AD720160DFF530E7D" />
+      </source_files>
+      <skipped_functions>
+        <skipped_function id="8264" original_id="8264" token="0x6000001" name="Main(string[])" type_name="AutoGeneratedProgram" reason="attribute_excluded" />
+      </skipped_functions>
+    </module>
+    <module id="B4C242AFE414ED4EA95D5394031E866901000000" name="Lab2.exe" path="Lab2.exe" block_coverage="41.03" line_coverage="36.89" blocks_covered="519" blocks_not_covered="746" lines_covered="370" lines_partially_covered="7" lines_not_covered="626">
+      <functions>
+        <function id="8330" token="0x6000005" name="get_Id()" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="13" end_line="13" start_column="25" end_column="29" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8338" token="0x6000006" name="set_Id(int)" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="13" end_line="13" start_column="30" end_column="34" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8347" token="0x6000007" name="get_Name()" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="14" end_line="14" start_column="30" end_column="34" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8355" token="0x6000008" name="set_Name(string)" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="14" end_line="14" start_column="35" end_column="39" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8364" token="0x6000009" name="get_Gender()" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="15" end_line="15" start_column="32" end_column="36" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8372" token="0x600000a" name="set_Gender(string)" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="15" end_line="15" start_column="37" end_column="41" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8381" token="0x600000b" name="get_Age()" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="16" end_line="16" start_column="26" end_column="30" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8389" token="0x600000c" name="set_Age(int)" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="16" end_line="16" start_column="31" end_column="35" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8398" token="0x600000d" name="get_Hobbies()" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="17" end_line="17" start_column="39" end_column="43" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8406" token="0x600000e" name="set_Hobbies(System.Collections.Generic.List&lt;string&gt;)" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="17" end_line="17" start_column="44" end_column="48" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8415" token="0x600000f" name="get_Friends()" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="18" end_line="18" start_column="36" end_column="40" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8423" token="0x6000010" name="set_Friends(System.Collections.Generic.List&lt;int&gt;)" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="18" end_line="18" start_column="41" end_column="45" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8432" token="0x6000011" name="Person()" namespace="GreetingConsoleApp" type_name="Person" block_coverage="100.00" line_coverage="100.00" blocks_covered="4" blocks_not_covered="0" lines_covered="4" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="14" end_line="14" start_column="44" end_column="56" covered="yes" />
+            <range source_id="1" start_line="15" end_line="15" start_column="46" end_column="58" covered="yes" />
+            <range source_id="1" start_line="17" end_line="17" start_column="53" end_column="71" covered="yes" />
+            <range source_id="1" start_line="18" end_line="18" start_column="50" end_column="65" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8485" token="0x6000012" name="get_Id()" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="23" end_line="23" start_column="25" end_column="29" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8493" token="0x6000013" name="set_Id(int)" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="23" end_line="23" start_column="30" end_column="34" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8502" token="0x6000014" name="get_Text()" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="24" end_line="24" start_column="30" end_column="34" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8510" token="0x6000015" name="set_Text(string)" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="24" end_line="24" start_column="35" end_column="39" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8519" token="0x6000016" name="get_Gender()" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="25" end_line="25" start_column="32" end_column="36" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8527" token="0x6000017" name="set_Gender(string)" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="25" end_line="25" start_column="37" end_column="41" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8536" token="0x6000018" name="get_MinAge()" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="26" end_line="26" start_column="29" end_column="33" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8544" token="0x6000019" name="set_MinAge(int)" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="26" end_line="26" start_column="34" end_column="38" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8553" token="0x600001a" name="get_MaxAge()" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="27" end_line="27" start_column="29" end_column="33" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8561" token="0x600001b" name="set_MaxAge(int)" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="27" end_line="27" start_column="34" end_column="38" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8570" token="0x600001c" name="get_HobbyKeyword()" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="28" end_line="28" start_column="38" end_column="42" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8578" token="0x600001d" name="set_HobbyKeyword(string)" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="28" end_line="28" start_column="43" end_column="47" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8587" token="0x600001e" name="GreetingTemplate()" namespace="GreetingConsoleApp" type_name="GreetingTemplate" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="3" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="24" end_line="24" start_column="44" end_column="56" covered="yes" />
+            <range source_id="1" start_line="25" end_line="25" start_column="46" end_column="51" covered="yes" />
+            <range source_id="1" start_line="28" end_line="28" start_column="52" end_column="57" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8629" token="0x600001f" name="get_Id()" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="1" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="33" end_line="33" start_column="25" end_column="29" covered="no" />
+          </ranges>
+        </function>
+        <function id="8637" token="0x6000020" name="set_Id(int)" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="33" end_line="33" start_column="30" end_column="34" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8646" token="0x6000021" name="get_PersonId()" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="34" end_line="34" start_column="31" end_column="35" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8654" token="0x6000022" name="set_PersonId(int)" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="34" end_line="34" start_column="36" end_column="40" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8663" token="0x6000023" name="get_EventName()" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="35" end_line="35" start_column="35" end_column="39" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8671" token="0x6000024" name="set_EventName(string)" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="35" end_line="35" start_column="40" end_column="44" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8680" token="0x6000025" name="get_GreetingText()" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="36" end_line="36" start_column="38" end_column="42" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8688" token="0x6000026" name="set_GreetingText(string)" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="36" end_line="36" start_column="43" end_column="47" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8697" token="0x6000027" name="get_SentDate()" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="37" end_line="37" start_column="36" end_column="40" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8705" token="0x6000028" name="set_SentDate(System.DateTime)" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="1" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="37" end_line="37" start_column="41" end_column="45" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8714" token="0x6000029" name="GreetingRecord()" namespace="GreetingConsoleApp" type_name="GreetingRecord" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="2" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="35" end_line="35" start_column="49" end_column="61" covered="yes" />
+            <range source_id="1" start_line="36" end_line="36" start_column="52" end_column="64" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8745" token="0x600002a" name="get_ConnectionString()" namespace="GreetingConsoleApp" type_name="Database" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="1" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="43" end_line="43" start_column="50" end_column="75" covered="no" />
+          </ranges>
+        </function>
+        <function id="8752" token="0x600002b" name="Initialize()" namespace="GreetingConsoleApp" type_name="Database" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="14" lines_covered="0" lines_partially_covered="0" lines_not_covered="57">
+          <ranges>
+            <range source_id="1" start_line="46" end_line="46" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="47" end_line="47" start_column="13" end_column="75" covered="no" />
+            <range source_id="1" start_line="48" end_line="48" start_column="13" end_column="31" covered="no" />
+            <range source_id="1" start_line="50" end_line="96" start_column="13" end_column="15" covered="no" />
+            <range source_id="1" start_line="98" end_line="98" start_column="13" end_column="20" covered="no" />
+            <range source_id="1" start_line="98" end_line="98" start_column="33" end_column="41" covered="no" />
+            <range source_id="1" start_line="98" end_line="98" start_column="22" end_column="29" covered="no" />
+            <range source_id="1" start_line="99" end_line="99" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="100" end_line="100" start_column="17" end_column="60" covered="no" />
+            <range source_id="1" start_line="101" end_line="101" start_column="17" end_column="39" covered="no" />
+            <range source_id="1" start_line="102" end_line="102" start_column="17" end_column="39" covered="no" />
+            <range source_id="1" start_line="103" end_line="103" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="98" end_line="98" start_column="30" end_column="32" covered="no" />
+            <range source_id="1" start_line="104" end_line="104" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="8940" token="0x600002c" name="ContactRepository(string)" namespace="GreetingConsoleApp" type_name="ContactRepository" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="4" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="111" end_line="111" start_column="9" end_column="58" covered="yes" />
+            <range source_id="1" start_line="112" end_line="112" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="113" end_line="113" start_column="13" end_column="50" covered="yes" />
+            <range source_id="1" start_line="114" end_line="114" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="8960" token="0x600002d" name="AddPerson(GreetingConsoleApp.Person)" namespace="GreetingConsoleApp" type_name="ContactRepository" block_coverage="100.00" line_coverage="100.00" blocks_covered="60" blocks_not_covered="0" lines_covered="32" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="117" end_line="117" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="118" end_line="118" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="119" end_line="119" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="120" end_line="120" start_column="13" end_column="67" covered="yes" />
+            <range source_id="1" start_line="122" end_line="122" start_column="13" end_column="59" covered="yes" />
+            <range source_id="1" start_line="123" end_line="123" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="124" end_line="127" start_column="13" end_column="46" covered="yes" />
+            <range source_id="1" start_line="128" end_line="128" start_column="13" end_column="79" covered="yes" />
+            <range source_id="1" start_line="129" end_line="129" start_column="13" end_column="83" covered="yes" />
+            <range source_id="1" start_line="130" end_line="130" start_column="13" end_column="70" covered="yes" />
+            <range source_id="1" start_line="132" end_line="132" start_column="13" end_column="74" covered="yes" />
+            <range source_id="1" start_line="134" end_line="134" start_column="13" end_column="20" covered="yes" />
+            <range source_id="1" start_line="134" end_line="134" start_column="35" end_column="156" covered="yes" />
+            <range source_id="1" start_line="134" end_line="134" start_column="22" end_column="31" covered="yes" />
+            <range source_id="1" start_line="135" end_line="135" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="136" end_line="136" start_column="17" end_column="59" covered="yes" />
+            <range source_id="1" start_line="137" end_line="137" start_column="17" end_column="52" covered="yes" />
+            <range source_id="1" start_line="138" end_line="140" start_column="17" end_column="50" covered="yes" />
+            <range source_id="1" start_line="141" end_line="141" start_column="17" end_column="73" covered="yes" />
+            <range source_id="1" start_line="142" end_line="142" start_column="17" end_column="67" covered="yes" />
+            <range source_id="1" start_line="143" end_line="143" start_column="17" end_column="44" covered="yes" />
+            <range source_id="1" start_line="144" end_line="144" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="134" end_line="134" start_column="32" end_column="34" covered="yes" />
+            <range source_id="1" start_line="146" end_line="146" start_column="13" end_column="20" covered="yes" />
+            <range source_id="1" start_line="146" end_line="146" start_column="38" end_column="63" covered="yes" />
+            <range source_id="1" start_line="146" end_line="146" start_column="22" end_column="34" covered="yes" />
+            <range source_id="1" start_line="147" end_line="147" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="148" end_line="148" start_column="17" end_column="88" covered="yes" />
+            <range source_id="1" start_line="149" end_line="149" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="146" end_line="146" start_column="35" end_column="37" covered="yes" />
+            <range source_id="1" start_line="151" end_line="151" start_column="13" end_column="34" covered="yes" />
+            <range source_id="1" start_line="152" end_line="152" start_column="13" end_column="29" covered="yes" />
+            <range source_id="1" start_line="153" end_line="153" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="9544" token="0x600002e" name="UpdatePerson(GreetingConsoleApp.Person)" namespace="GreetingConsoleApp" type_name="ContactRepository" block_coverage="100.00" line_coverage="100.00" blocks_covered="78" blocks_not_covered="0" lines_covered="44" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="156" end_line="156" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="157" end_line="157" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="158" end_line="158" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="159" end_line="159" start_column="13" end_column="67" covered="yes" />
+            <range source_id="1" start_line="161" end_line="161" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="162" end_line="162" start_column="13" end_column="46" covered="yes" />
+            <range source_id="1" start_line="163" end_line="166" start_column="13" end_column="34" covered="yes" />
+            <range source_id="1" start_line="167" end_line="167" start_column="13" end_column="62" covered="yes" />
+            <range source_id="1" start_line="168" end_line="168" start_column="13" end_column="73" covered="yes" />
+            <range source_id="1" start_line="169" end_line="169" start_column="13" end_column="77" covered="yes" />
+            <range source_id="1" start_line="170" end_line="170" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="171" end_line="171" start_column="13" end_column="38" covered="yes" />
+            <range source_id="1" start_line="173" end_line="173" start_column="13" end_column="60" covered="yes" />
+            <range source_id="1" start_line="174" end_line="174" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="175" end_line="175" start_column="13" end_column="97" covered="yes" />
+            <range source_id="1" start_line="176" end_line="176" start_column="13" end_column="75" covered="yes" />
+            <range source_id="1" start_line="177" end_line="177" start_column="13" end_column="45" covered="yes" />
+            <range source_id="1" start_line="179" end_line="179" start_column="13" end_column="20" covered="yes" />
+            <range source_id="1" start_line="179" end_line="179" start_column="35" end_column="156" covered="yes" />
+            <range source_id="1" start_line="179" end_line="179" start_column="22" end_column="31" covered="yes" />
+            <range source_id="1" start_line="180" end_line="180" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="181" end_line="181" start_column="17" end_column="59" covered="yes" />
+            <range source_id="1" start_line="182" end_line="182" start_column="17" end_column="52" covered="yes" />
+            <range source_id="1" start_line="183" end_line="185" start_column="17" end_column="50" covered="yes" />
+            <range source_id="1" start_line="186" end_line="186" start_column="17" end_column="74" covered="yes" />
+            <range source_id="1" start_line="187" end_line="187" start_column="17" end_column="67" covered="yes" />
+            <range source_id="1" start_line="188" end_line="188" start_column="17" end_column="44" covered="yes" />
+            <range source_id="1" start_line="189" end_line="189" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="179" end_line="179" start_column="32" end_column="34" covered="yes" />
+            <range source_id="1" start_line="191" end_line="191" start_column="13" end_column="60" covered="yes" />
+            <range source_id="1" start_line="192" end_line="192" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="193" end_line="195" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="196" end_line="196" start_column="13" end_column="75" covered="yes" />
+            <range source_id="1" start_line="197" end_line="197" start_column="13" end_column="45" covered="yes" />
+            <range source_id="1" start_line="199" end_line="199" start_column="13" end_column="20" covered="yes" />
+            <range source_id="1" start_line="199" end_line="199" start_column="38" end_column="63" covered="yes" />
+            <range source_id="1" start_line="199" end_line="199" start_column="22" end_column="34" covered="yes" />
+            <range source_id="1" start_line="200" end_line="200" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="201" end_line="201" start_column="17" end_column="89" covered="yes" />
+            <range source_id="1" start_line="202" end_line="202" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="199" end_line="199" start_column="35" end_column="37" covered="yes" />
+            <range source_id="1" start_line="204" end_line="204" start_column="13" end_column="34" covered="yes" />
+            <range source_id="1" start_line="205" end_line="205" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="10284" token="0x600002f" name="DeletePerson(int)" namespace="GreetingConsoleApp" type_name="ContactRepository" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="11" lines_covered="0" lines_partially_covered="0" lines_not_covered="8">
+          <ranges>
+            <range source_id="1" start_line="208" end_line="208" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="209" end_line="209" start_column="13" end_column="76" covered="no" />
+            <range source_id="1" start_line="210" end_line="210" start_column="13" end_column="31" covered="no" />
+            <range source_id="1" start_line="212" end_line="212" start_column="13" end_column="56" covered="no" />
+            <range source_id="1" start_line="213" end_line="213" start_column="13" end_column="69" covered="no" />
+            <range source_id="1" start_line="214" end_line="214" start_column="13" end_column="52" covered="no" />
+            <range source_id="1" start_line="215" end_line="215" start_column="13" end_column="35" covered="no" />
+            <range source_id="1" start_line="216" end_line="216" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="10420" token="0x6000030" name="GetPerson(int)" namespace="GreetingConsoleApp" type_name="ContactRepository" block_coverage="96.67" line_coverage="90.48" blocks_covered="29" blocks_not_covered="1" lines_covered="19" lines_partially_covered="0" lines_not_covered="2">
+          <ranges>
+            <range source_id="1" start_line="219" end_line="219" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="220" end_line="220" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="221" end_line="221" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="223" end_line="223" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="224" end_line="224" start_column="13" end_column="91" covered="yes" />
+            <range source_id="1" start_line="225" end_line="225" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="227" end_line="227" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="228" end_line="228" start_column="13" end_column="32" covered="yes" />
+            <range source_id="1" start_line="229" end_line="229" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="230" end_line="230" start_column="17" end_column="29" covered="no" />
+            <range source_id="1" start_line="233" end_line="239" start_column="13" end_column="15" covered="yes" />
+            <range source_id="1" start_line="241" end_line="241" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="242" end_line="242" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="243" end_line="243" start_column="13" end_column="27" covered="yes" />
+            <range source_id="1" start_line="244" end_line="244" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="10708" token="0x6000031" name="GetAllPersons()" namespace="GreetingConsoleApp" type_name="ContactRepository" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="37" lines_covered="0" lines_partially_covered="0" lines_not_covered="24">
+          <ranges>
+            <range source_id="1" start_line="247" end_line="247" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="248" end_line="248" start_column="13" end_column="76" covered="no" />
+            <range source_id="1" start_line="249" end_line="249" start_column="13" end_column="31" covered="no" />
+            <range source_id="1" start_line="251" end_line="251" start_column="13" end_column="46" covered="no" />
+            <range source_id="1" start_line="253" end_line="253" start_column="13" end_column="56" covered="no" />
+            <range source_id="1" start_line="254" end_line="254" start_column="13" end_column="90" covered="no" />
+            <range source_id="1" start_line="255" end_line="255" start_column="13" end_column="52" covered="no" />
+            <range source_id="1" start_line="258" end_line="258" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="259" end_line="265" start_column="17" end_column="20" covered="no" />
+            <range source_id="1" start_line="266" end_line="266" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="257" end_line="257" start_column="13" end_column="34" covered="no" />
+            <range source_id="1" start_line="268" end_line="268" start_column="13" end_column="20" covered="no" />
+            <range source_id="1" start_line="268" end_line="268" start_column="36" end_column="43" covered="no" />
+            <range source_id="1" start_line="268" end_line="268" start_column="22" end_column="32" covered="no" />
+            <range source_id="1" start_line="269" end_line="269" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="270" end_line="270" start_column="17" end_column="68" covered="no" />
+            <range source_id="1" start_line="271" end_line="271" start_column="17" end_column="68" covered="no" />
+            <range source_id="1" start_line="272" end_line="272" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="268" end_line="268" start_column="33" end_column="35" covered="no" />
+            <range source_id="1" start_line="274" end_line="274" start_column="13" end_column="28" covered="no" />
+            <range source_id="1" start_line="275" end_line="275" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="11040" token="0x6000032" name="GetHobbies(Microsoft.Data.Sqlite.SqliteConnection, int)" namespace="GreetingConsoleApp" type_name="ContactRepository" block_coverage="100.00" line_coverage="100.00" blocks_covered="15" blocks_not_covered="0" lines_covered="12" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="278" end_line="278" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="279" end_line="279" start_column="13" end_column="46" covered="yes" />
+            <range source_id="1" start_line="280" end_line="280" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="281" end_line="281" start_column="13" end_column="108" covered="yes" />
+            <range source_id="1" start_line="282" end_line="282" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="283" end_line="283" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="285" end_line="285" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="286" end_line="286" start_column="17" end_column="50" covered="yes" />
+            <range source_id="1" start_line="287" end_line="287" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="284" end_line="284" start_column="13" end_column="34" covered="yes" />
+            <range source_id="1" start_line="289" end_line="289" start_column="13" end_column="28" covered="yes" />
+            <range source_id="1" start_line="290" end_line="290" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="11196" token="0x6000033" name="GetFriends(Microsoft.Data.Sqlite.SqliteConnection, int)" namespace="GreetingConsoleApp" type_name="ContactRepository" block_coverage="100.00" line_coverage="100.00" blocks_covered="25" blocks_not_covered="0" lines_covered="23" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="293" end_line="293" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="294" end_line="294" start_column="13" end_column="46" covered="yes" />
+            <range source_id="1" start_line="295" end_line="295" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="296" end_line="299" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="300" end_line="300" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="301" end_line="301" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="303" end_line="303" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="304" end_line="304" start_column="17" end_column="47" covered="yes" />
+            <range source_id="1" start_line="305" end_line="305" start_column="17" end_column="48" covered="yes" />
+            <range source_id="1" start_line="306" end_line="306" start_column="17" end_column="38" covered="yes" />
+            <range source_id="1" start_line="307" end_line="307" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="308" end_line="308" start_column="21" end_column="40" covered="yes" />
+            <range source_id="1" start_line="309" end_line="309" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="311" end_line="311" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="312" end_line="312" start_column="21" end_column="39" covered="yes" />
+            <range source_id="1" start_line="313" end_line="313" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="314" end_line="314" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="302" end_line="302" start_column="13" end_column="34" covered="yes" />
+            <range source_id="1" start_line="316" end_line="316" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="317" end_line="317" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="11432" token="0x6000034" name="AddFriendRelationInternal(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, int, int)" namespace="GreetingConsoleApp" type_name="ContactRepository" block_coverage="89.66" line_coverage="81.48" blocks_covered="26" blocks_not_covered="3" lines_covered="22" lines_partially_covered="1" lines_not_covered="4">
+          <ranges>
+            <range source_id="1" start_line="320" end_line="320" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="321" end_line="321" start_column="13" end_column="70" covered="partial" />
+            <range source_id="1" start_line="322" end_line="322" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="323" end_line="323" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="326" end_line="326" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="327" end_line="327" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="329" end_line="329" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="330" end_line="330" start_column="13" end_column="45" covered="yes" />
+            <range source_id="1" start_line="331" end_line="334" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="335" end_line="335" start_column="13" end_column="62" covered="yes" />
+            <range source_id="1" start_line="336" end_line="336" start_column="13" end_column="63" covered="yes" />
+            <range source_id="1" start_line="338" end_line="338" start_column="13" end_column="69" covered="yes" />
+            <range source_id="1" start_line="339" end_line="339" start_column="13" end_column="24" covered="yes" />
+            <range source_id="1" start_line="340" end_line="340" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="341" end_line="341" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="344" end_line="344" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="345" end_line="345" start_column="13" end_column="46" covered="yes" />
+            <range source_id="1" start_line="346" end_line="348" start_column="13" end_column="48" covered="yes" />
+            <range source_id="1" start_line="349" end_line="349" start_column="13" end_column="63" covered="yes" />
+            <range source_id="1" start_line="350" end_line="350" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="351" end_line="351" start_column="13" end_column="38" covered="yes" />
+            <range source_id="1" start_line="352" end_line="352" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="11676" token="0x6000035" name="TemplateRepository(string)" namespace="GreetingConsoleApp" type_name="TemplateRepository" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="4" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="359" end_line="359" start_column="9" end_column="59" covered="yes" />
+            <range source_id="1" start_line="360" end_line="360" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="361" end_line="361" start_column="13" end_column="50" covered="yes" />
+            <range source_id="1" start_line="362" end_line="362" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="11696" token="0x6000036" name="AddTemplate(GreetingConsoleApp.GreetingTemplate)" namespace="GreetingConsoleApp" type_name="TemplateRepository" block_coverage="100.00" line_coverage="100.00" blocks_covered="28" blocks_not_covered="0" lines_covered="15" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="365" end_line="365" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="366" end_line="366" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="367" end_line="367" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="369" end_line="369" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="370" end_line="373" start_column="13" end_column="46" covered="yes" />
+            <range source_id="1" start_line="374" end_line="374" start_column="13" end_column="72" covered="yes" />
+            <range source_id="1" start_line="375" end_line="375" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="376" end_line="376" start_column="13" end_column="69" covered="yes" />
+            <range source_id="1" start_line="377" end_line="377" start_column="13" end_column="69" covered="yes" />
+            <range source_id="1" start_line="378" end_line="378" start_column="13" end_column="88" covered="yes" />
+            <range source_id="1" start_line="380" end_line="380" start_column="13" end_column="57" covered="yes" />
+            <range source_id="1" start_line="381" end_line="381" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="11956" token="0x6000037" name="DeleteTemplate(int)" namespace="GreetingConsoleApp" type_name="TemplateRepository" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="11" lines_covered="0" lines_partially_covered="0" lines_not_covered="8">
+          <ranges>
+            <range source_id="1" start_line="384" end_line="384" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="385" end_line="385" start_column="13" end_column="76" covered="no" />
+            <range source_id="1" start_line="386" end_line="386" start_column="13" end_column="31" covered="no" />
+            <range source_id="1" start_line="388" end_line="388" start_column="13" end_column="56" covered="no" />
+            <range source_id="1" start_line="389" end_line="389" start_column="13" end_column="79" covered="no" />
+            <range source_id="1" start_line="390" end_line="390" start_column="13" end_column="52" covered="no" />
+            <range source_id="1" start_line="391" end_line="391" start_column="13" end_column="35" covered="no" />
+            <range source_id="1" start_line="392" end_line="392" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="12092" token="0x6000038" name="GetTemplates()" namespace="GreetingConsoleApp" type_name="TemplateRepository" block_coverage="100.00" line_coverage="100.00" blocks_covered="28" blocks_not_covered="0" lines_covered="24" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="395" end_line="395" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="396" end_line="396" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="397" end_line="397" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="399" end_line="399" start_column="13" end_column="58" covered="yes" />
+            <range source_id="1" start_line="400" end_line="400" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="401" end_line="404" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="406" end_line="406" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="408" end_line="408" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="409" end_line="417" start_column="17" end_column="20" covered="yes" />
+            <range source_id="1" start_line="418" end_line="418" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="407" end_line="407" start_column="13" end_column="34" covered="yes" />
+            <range source_id="1" start_line="420" end_line="420" start_column="13" end_column="30" covered="yes" />
+            <range source_id="1" start_line="421" end_line="421" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12352" token="0x6000039" name="GetTemplate(int)" namespace="GreetingConsoleApp" type_name="TemplateRepository" block_coverage="100.00" line_coverage="100.00" blocks_covered="5" blocks_not_covered="0" lines_covered="3" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="424" end_line="424" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="425" end_line="425" start_column="13" end_column="67" covered="yes" />
+            <range source_id="1" start_line="426" end_line="426" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12406" token="0x600003a" name="GreetingHistory(string)" namespace="GreetingConsoleApp" type_name="GreetingHistory" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="4" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="433" end_line="433" start_column="9" end_column="56" covered="yes" />
+            <range source_id="1" start_line="434" end_line="434" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="435" end_line="435" start_column="13" end_column="50" covered="yes" />
+            <range source_id="1" start_line="436" end_line="436" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12424" token="0x600003b" name="AddRecord(GreetingConsoleApp.GreetingRecord)" namespace="GreetingConsoleApp" type_name="GreetingHistory" block_coverage="100.00" line_coverage="100.00" blocks_covered="25" blocks_not_covered="0" lines_covered="13" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="439" end_line="439" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="440" end_line="440" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="441" end_line="441" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="443" end_line="443" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="444" end_line="446" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="447" end_line="447" start_column="13" end_column="71" covered="yes" />
+            <range source_id="1" start_line="448" end_line="448" start_column="13" end_column="80" covered="yes" />
+            <range source_id="1" start_line="449" end_line="449" start_column="13" end_column="86" covered="yes" />
+            <range source_id="1" start_line="450" end_line="450" start_column="13" end_column="115" covered="yes" />
+            <range source_id="1" start_line="451" end_line="451" start_column="13" end_column="35" covered="yes" />
+            <range source_id="1" start_line="452" end_line="452" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12660" token="0x600003c" name="WasUsedForPerson(int, string)" namespace="GreetingConsoleApp" type_name="GreetingHistory" block_coverage="100.00" line_coverage="100.00" blocks_covered="14" blocks_not_covered="0" lines_covered="12" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="455" end_line="455" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="456" end_line="456" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="457" end_line="457" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="459" end_line="459" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="460" end_line="463" start_column="13" end_column="71" covered="yes" />
+            <range source_id="1" start_line="464" end_line="464" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="465" end_line="465" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="467" end_line="467" start_column="13" end_column="61" covered="yes" />
+            <range source_id="1" start_line="468" end_line="468" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="12824" token="0x600003d" name="WasUsedForFriends(GreetingConsoleApp.Person, string)" namespace="GreetingConsoleApp" type_name="GreetingHistory" block_coverage="100.00" line_coverage="100.00" blocks_covered="28" blocks_not_covered="0" lines_covered="21" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="471" end_line="471" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="472" end_line="472" start_column="13" end_column="43" covered="yes" />
+            <range source_id="1" start_line="473" end_line="473" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="474" end_line="474" start_column="17" end_column="30" covered="yes" />
+            <range source_id="1" start_line="477" end_line="477" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="478" end_line="478" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="480" end_line="480" start_column="13" end_column="20" covered="yes" />
+            <range source_id="1" start_line="480" end_line="480" start_column="38" end_column="52" covered="yes" />
+            <range source_id="1" start_line="480" end_line="480" start_column="22" end_column="34" covered="yes" />
+            <range source_id="1" start_line="481" end_line="481" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="482" end_line="482" start_column="17" end_column="60" covered="yes" />
+            <range source_id="1" start_line="483" end_line="486" start_column="17" end_column="75" covered="yes" />
+            <range source_id="1" start_line="487" end_line="487" start_column="17" end_column="68" covered="yes" />
+            <range source_id="1" start_line="488" end_line="488" start_column="17" end_column="60" covered="yes" />
+            <range source_id="1" start_line="490" end_line="490" start_column="17" end_column="62" covered="yes" />
+            <range source_id="1" start_line="491" end_line="491" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="492" end_line="492" start_column="21" end_column="33" covered="yes" />
+            <range source_id="1" start_line="494" end_line="494" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="480" end_line="480" start_column="35" end_column="37" covered="yes" />
+            <range source_id="1" start_line="496" end_line="496" start_column="13" end_column="26" covered="yes" />
+            <range source_id="1" start_line="497" end_line="497" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="13100" token="0x600003e" name="GetRecordsForPerson(int)" namespace="GreetingConsoleApp" type_name="GreetingHistory" block_coverage="100.00" line_coverage="100.00" blocks_covered="29" blocks_not_covered="0" lines_covered="25" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="500" end_line="500" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="501" end_line="501" start_column="13" end_column="76" covered="yes" />
+            <range source_id="1" start_line="502" end_line="502" start_column="13" end_column="31" covered="yes" />
+            <range source_id="1" start_line="504" end_line="504" start_column="13" end_column="54" covered="yes" />
+            <range source_id="1" start_line="505" end_line="505" start_column="13" end_column="56" covered="yes" />
+            <range source_id="1" start_line="506" end_line="510" start_column="13" end_column="42" covered="yes" />
+            <range source_id="1" start_line="511" end_line="511" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="513" end_line="513" start_column="13" end_column="52" covered="yes" />
+            <range source_id="1" start_line="515" end_line="515" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="516" end_line="523" start_column="17" end_column="20" covered="yes" />
+            <range source_id="1" start_line="524" end_line="524" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="514" end_line="514" start_column="13" end_column="34" covered="yes" />
+            <range source_id="1" start_line="526" end_line="526" start_column="13" end_column="28" covered="yes" />
+            <range source_id="1" start_line="527" end_line="527" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="13380" token="0x600003f" name="GetAllRecords()" namespace="GreetingConsoleApp" type_name="GreetingHistory" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="27" lines_covered="0" lines_partially_covered="0" lines_not_covered="23">
+          <ranges>
+            <range source_id="1" start_line="530" end_line="530" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="531" end_line="531" start_column="13" end_column="76" covered="no" />
+            <range source_id="1" start_line="532" end_line="532" start_column="13" end_column="31" covered="no" />
+            <range source_id="1" start_line="534" end_line="534" start_column="13" end_column="54" covered="no" />
+            <range source_id="1" start_line="535" end_line="535" start_column="13" end_column="56" covered="no" />
+            <range source_id="1" start_line="536" end_line="539" start_column="13" end_column="42" covered="no" />
+            <range source_id="1" start_line="541" end_line="541" start_column="13" end_column="52" covered="no" />
+            <range source_id="1" start_line="543" end_line="543" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="544" end_line="551" start_column="17" end_column="20" covered="no" />
+            <range source_id="1" start_line="552" end_line="552" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="542" end_line="542" start_column="13" end_column="34" covered="no" />
+            <range source_id="1" start_line="554" end_line="554" start_column="13" end_column="28" covered="no" />
+            <range source_id="1" start_line="555" end_line="555" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="13636" token="0x6000040" name="GreetingGenerator(GreetingConsoleApp.TemplateRepository, GreetingConsoleApp.GreetingHistory)" namespace="GreetingConsoleApp" type_name="GreetingGenerator" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="5" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="563" end_line="563" start_column="9" end_column="97" covered="yes" />
+            <range source_id="1" start_line="564" end_line="564" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="565" end_line="565" start_column="13" end_column="54" covered="yes" />
+            <range source_id="1" start_line="566" end_line="566" start_column="13" end_column="32" covered="yes" />
+            <range source_id="1" start_line="567" end_line="567" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="13660" token="0x6000041" name="GenerateGreeting(GreetingConsoleApp.Person, string)" namespace="GreetingConsoleApp" type_name="GreetingGenerator" block_coverage="96.55" line_coverage="91.67" blocks_covered="28" blocks_not_covered="1" lines_covered="22" lines_partially_covered="0" lines_not_covered="2">
+          <ranges>
+            <range source_id="1" start_line="570" end_line="570" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="571" end_line="571" start_column="13" end_column="54" covered="yes" />
+            <range source_id="1" start_line="572" end_line="572" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="573" end_line="573" start_column="17" end_column="65" covered="no" />
+            <range source_id="1" start_line="576" end_line="576" start_column="13" end_column="53" covered="yes" />
+            <range source_id="1" start_line="577" end_line="577" start_column="13" end_column="20" covered="yes" />
+            <range source_id="1" start_line="577" end_line="577" start_column="38" end_column="47" covered="yes" />
+            <range source_id="1" start_line="577" end_line="577" start_column="22" end_column="34" covered="yes" />
+            <range source_id="1" start_line="578" end_line="578" start_column="13" end_column="14" covered="yes" />
+            <range source_id="1" start_line="579" end_line="579" start_column="17" end_column="71" covered="yes" />
+            <range source_id="1" start_line="581" end_line="581" start_column="17" end_column="64" covered="yes" />
+            <range source_id="1" start_line="582" end_line="582" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="583" end_line="583" start_column="21" end_column="30" covered="yes" />
+            <range source_id="1" start_line="586" end_line="586" start_column="17" end_column="62" covered="yes" />
+            <range source_id="1" start_line="587" end_line="587" start_column="17" end_column="18" covered="yes" />
+            <range source_id="1" start_line="588" end_line="588" start_column="21" end_column="30" covered="yes" />
+            <range source_id="1" start_line="591" end_line="597" start_column="17" end_column="20" covered="yes" />
+            <range source_id="1" start_line="599" end_line="599" start_column="17" end_column="29" covered="yes" />
+            <range source_id="1" start_line="577" end_line="577" start_column="35" end_column="37" covered="yes" />
+            <range source_id="1" start_line="602" end_line="602" start_column="13" end_column="82" covered="yes" />
+            <range source_id="1" start_line="603" end_line="603" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="13908" token="0x6000042" name="FilterTemplates(GreetingConsoleApp.Person)" namespace="GreetingConsoleApp" type_name="GreetingGenerator" block_coverage="100.00" line_coverage="100.00" blocks_covered="10" blocks_not_covered="0" lines_covered="13" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="606" end_line="606" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="607" end_line="607" start_column="13" end_column="64" covered="yes" />
+            <range source_id="1" start_line="608" end_line="617" start_column="13" end_column="27" covered="yes" />
+            <range source_id="1" start_line="618" end_line="618" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="14012" token="0x6000043" name="BuildGreeting(GreetingConsoleApp.Person, GreetingConsoleApp.GreetingTemplate, string)" namespace="GreetingConsoleApp" type_name="GreetingGenerator" block_coverage="100.00" line_coverage="100.00" blocks_covered="6" blocks_not_covered="0" lines_covered="5" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="621" end_line="621" start_column="9" end_column="10" covered="yes" />
+            <range source_id="1" start_line="622" end_line="624" start_column="13" end_column="48" covered="yes" />
+            <range source_id="1" start_line="625" end_line="625" start_column="9" end_column="10" covered="yes" />
+          </ranges>
+        </function>
+        <function id="14064" token="0x6000044" name="Main()" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="10" lines_covered="0" lines_partially_covered="0" lines_not_covered="8">
+          <ranges>
+            <range source_id="1" start_line="631" end_line="631" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="632" end_line="632" start_column="13" end_column="35" covered="no" />
+            <range source_id="1" start_line="634" end_line="634" start_column="13" end_column="86" covered="no" />
+            <range source_id="1" start_line="635" end_line="635" start_column="13" end_column="88" covered="no" />
+            <range source_id="1" start_line="636" end_line="636" start_column="13" end_column="74" covered="no" />
+            <range source_id="1" start_line="637" end_line="637" start_column="13" end_column="80" covered="no" />
+            <range source_id="1" start_line="639" end_line="639" start_column="13" end_column="84" covered="no" />
+            <range source_id="1" start_line="640" end_line="640" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="14136" token="0x6000045" name="RunMainMenu(GreetingConsoleApp.ContactRepository, GreetingConsoleApp.TemplateRepository, GreetingConsoleApp.GreetingHistory, GreetingConsoleApp.GreetingGenerator)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="26" lines_covered="0" lines_partially_covered="0" lines_not_covered="27">
+          <ranges>
+            <range source_id="1" start_line="647" end_line="647" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="649" end_line="649" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="650" end_line="650" start_column="17" end_column="33" covered="no" />
+            <range source_id="1" start_line="651" end_line="651" start_column="17" end_column="102" covered="no" />
+            <range source_id="1" start_line="652" end_line="652" start_column="17" end_column="50" covered="no" />
+            <range source_id="1" start_line="653" end_line="653" start_column="17" end_column="62" covered="no" />
+            <range source_id="1" start_line="654" end_line="654" start_column="17" end_column="68" covered="no" />
+            <range source_id="1" start_line="655" end_line="655" start_column="17" end_column="62" covered="no" />
+            <range source_id="1" start_line="656" end_line="656" start_column="17" end_column="47" covered="no" />
+            <range source_id="1" start_line="657" end_line="657" start_column="17" end_column="51" covered="no" />
+            <range source_id="1" start_line="659" end_line="659" start_column="17" end_column="49" covered="no" />
+            <range source_id="1" start_line="660" end_line="660" start_column="17" end_column="37" covered="no" />
+            <range source_id="1" start_line="662" end_line="662" start_column="17" end_column="32" covered="no" />
+            <range source_id="1" start_line="665" end_line="665" start_column="25" end_column="60" covered="no" />
+            <range source_id="1" start_line="666" end_line="666" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="668" end_line="668" start_column="25" end_column="62" covered="no" />
+            <range source_id="1" start_line="669" end_line="669" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="671" end_line="671" start_column="25" end_column="76" covered="no" />
+            <range source_id="1" start_line="672" end_line="672" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="674" end_line="674" start_column="25" end_column="69" covered="no" />
+            <range source_id="1" start_line="675" end_line="675" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="677" end_line="677" start_column="25" end_column="32" covered="no" />
+            <range source_id="1" start_line="679" end_line="679" start_column="25" end_column="62" covered="no" />
+            <range source_id="1" start_line="680" end_line="680" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="682" end_line="682" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="648" end_line="648" start_column="13" end_column="25" covered="no" />
+            <range source_id="1" start_line="683" end_line="683" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="14384" token="0x6000046" name="RunContactsMenu(GreetingConsoleApp.ContactRepository)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="26" lines_covered="0" lines_partially_covered="0" lines_not_covered="27">
+          <ranges>
+            <range source_id="1" start_line="686" end_line="686" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="688" end_line="688" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="689" end_line="689" start_column="17" end_column="33" covered="no" />
+            <range source_id="1" start_line="690" end_line="690" start_column="17" end_column="55" covered="no" />
+            <range source_id="1" start_line="691" end_line="691" start_column="17" end_column="63" covered="no" />
+            <range source_id="1" start_line="692" end_line="692" start_column="17" end_column="58" covered="no" />
+            <range source_id="1" start_line="693" end_line="693" start_column="17" end_column="63" covered="no" />
+            <range source_id="1" start_line="694" end_line="694" start_column="17" end_column="57" covered="no" />
+            <range source_id="1" start_line="695" end_line="695" start_column="17" end_column="47" covered="no" />
+            <range source_id="1" start_line="696" end_line="696" start_column="17" end_column="51" covered="no" />
+            <range source_id="1" start_line="698" end_line="698" start_column="17" end_column="49" covered="no" />
+            <range source_id="1" start_line="699" end_line="699" start_column="17" end_column="37" covered="no" />
+            <range source_id="1" start_line="701" end_line="701" start_column="17" end_column="32" covered="no" />
+            <range source_id="1" start_line="704" end_line="704" start_column="25" end_column="60" covered="no" />
+            <range source_id="1" start_line="705" end_line="705" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="707" end_line="707" start_column="25" end_column="55" covered="no" />
+            <range source_id="1" start_line="708" end_line="708" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="710" end_line="710" start_column="25" end_column="56" covered="no" />
+            <range source_id="1" start_line="711" end_line="711" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="713" end_line="713" start_column="25" end_column="58" covered="no" />
+            <range source_id="1" start_line="714" end_line="714" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="716" end_line="716" start_column="25" end_column="32" covered="no" />
+            <range source_id="1" start_line="718" end_line="718" start_column="25" end_column="62" covered="no" />
+            <range source_id="1" start_line="719" end_line="719" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="721" end_line="721" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="687" end_line="687" start_column="13" end_column="25" covered="no" />
+            <range source_id="1" start_line="722" end_line="722" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="14632" token="0x6000047" name="ShowAllContacts(GreetingConsoleApp.ContactRepository)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="38" lines_covered="0" lines_partially_covered="0" lines_not_covered="17">
+          <ranges>
+            <range source_id="1" start_line="725" end_line="725" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="726" end_line="726" start_column="13" end_column="61" covered="no" />
+            <range source_id="1" start_line="727" end_line="727" start_column="13" end_column="36" covered="no" />
+            <range source_id="1" start_line="728" end_line="728" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="729" end_line="729" start_column="17" end_column="53" covered="no" />
+            <range source_id="1" start_line="730" end_line="730" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="733" end_line="733" start_column="13" end_column="52" covered="no" />
+            <range source_id="1" start_line="734" end_line="734" start_column="13" end_column="20" covered="no" />
+            <range source_id="1" start_line="734" end_line="734" start_column="36" end_column="43" covered="no" />
+            <range source_id="1" start_line="734" end_line="734" start_column="22" end_column="32" covered="no" />
+            <range source_id="1" start_line="735" end_line="735" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="736" end_line="736" start_column="17" end_column="100" covered="no" />
+            <range source_id="1" start_line="737" end_line="737" start_column="17" end_column="100" covered="no" />
+            <range source_id="1" start_line="738" end_line="738" start_column="17" end_column="118" covered="no" />
+            <range source_id="1" start_line="739" end_line="739" start_column="17" end_column="62" covered="no" />
+            <range source_id="1" start_line="740" end_line="740" start_column="17" end_column="66" covered="no" />
+            <range source_id="1" start_line="741" end_line="741" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="734" end_line="734" start_column="33" end_column="35" covered="no" />
+            <range source_id="1" start_line="743" end_line="743" start_column="13" end_column="28" covered="no" />
+            <range source_id="1" start_line="744" end_line="744" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="14952" token="0x6000048" name="AddContact(GreetingConsoleApp.ContactRepository)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="10" lines_covered="0" lines_partially_covered="0" lines_not_covered="10">
+          <ranges>
+            <range source_id="1" start_line="747" end_line="747" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="748" end_line="748" start_column="13" end_column="62" covered="no" />
+            <range source_id="1" start_line="749" end_line="749" start_column="13" end_column="84" covered="no" />
+            <range source_id="1" start_line="750" end_line="750" start_column="13" end_column="32" covered="no" />
+            <range source_id="1" start_line="751" end_line="751" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="752" end_line="752" start_column="17" end_column="54" covered="no" />
+            <range source_id="1" start_line="753" end_line="753" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="756" end_line="756" start_column="13" end_column="58" covered="no" />
+            <range source_id="1" start_line="757" end_line="757" start_column="13" end_column="66" covered="no" />
+            <range source_id="1" start_line="758" end_line="758" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="15040" token="0x6000049" name="EditContact(GreetingConsoleApp.ContactRepository)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="20" lines_covered="0" lines_partially_covered="0" lines_not_covered="20">
+          <ranges>
+            <range source_id="1" start_line="761" end_line="761" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="762" end_line="762" start_column="13" end_column="71" covered="no" />
+            <range source_id="1" start_line="763" end_line="763" start_column="13" end_column="63" covered="no" />
+            <range source_id="1" start_line="764" end_line="764" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="765" end_line="765" start_column="17" end_column="50" covered="no" />
+            <range source_id="1" start_line="766" end_line="766" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="769" end_line="769" start_column="13" end_column="60" covered="no" />
+            <range source_id="1" start_line="770" end_line="770" start_column="13" end_column="34" covered="no" />
+            <range source_id="1" start_line="771" end_line="771" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="772" end_line="772" start_column="17" end_column="52" covered="no" />
+            <range source_id="1" start_line="773" end_line="773" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="776" end_line="776" start_column="13" end_column="73" covered="no" />
+            <range source_id="1" start_line="777" end_line="777" start_column="13" end_column="33" covered="no" />
+            <range source_id="1" start_line="778" end_line="778" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="779" end_line="779" start_column="17" end_column="58" covered="no" />
+            <range source_id="1" start_line="780" end_line="780" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="783" end_line="783" start_column="13" end_column="38" covered="no" />
+            <range source_id="1" start_line="784" end_line="784" start_column="13" end_column="53" covered="no" />
+            <range source_id="1" start_line="785" end_line="785" start_column="13" end_column="47" covered="no" />
+            <range source_id="1" start_line="786" end_line="786" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="15196" token="0x600004a" name="DeleteContact(GreetingConsoleApp.ContactRepository)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="22" lines_covered="0" lines_partially_covered="0" lines_not_covered="20">
+          <ranges>
+            <range source_id="1" start_line="789" end_line="789" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="790" end_line="790" start_column="13" end_column="65" covered="no" />
+            <range source_id="1" start_line="791" end_line="791" start_column="13" end_column="63" covered="no" />
+            <range source_id="1" start_line="792" end_line="792" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="793" end_line="793" start_column="17" end_column="50" covered="no" />
+            <range source_id="1" start_line="794" end_line="794" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="797" end_line="797" start_column="13" end_column="60" covered="no" />
+            <range source_id="1" start_line="798" end_line="798" start_column="13" end_column="34" covered="no" />
+            <range source_id="1" start_line="799" end_line="799" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="800" end_line="800" start_column="17" end_column="52" covered="no" />
+            <range source_id="1" start_line="801" end_line="801" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="804" end_line="804" start_column="13" end_column="74" covered="no" />
+            <range source_id="1" start_line="805" end_line="805" start_column="13" end_column="46" covered="no" />
+            <range source_id="1" start_line="806" end_line="806" start_column="13" end_column="82" covered="no" />
+            <range source_id="1" start_line="807" end_line="807" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="808" end_line="808" start_column="17" end_column="52" covered="no" />
+            <range source_id="1" start_line="809" end_line="809" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="812" end_line="812" start_column="13" end_column="48" covered="no" />
+            <range source_id="1" start_line="813" end_line="813" start_column="13" end_column="45" covered="no" />
+            <range source_id="1" start_line="814" end_line="814" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="15376" token="0x600004b" name="ReadPersonFields(GreetingConsoleApp.ContactRepository, GreetingConsoleApp.Person)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="128" lines_covered="0" lines_partially_covered="0" lines_not_covered="88">
+          <ranges>
+            <range source_id="1" start_line="817" end_line="817" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="818" end_line="818" start_column="13" end_column="49" covered="no" />
+            <range source_id="1" start_line="820" end_line="822" start_column="13" end_column="55" covered="no" />
+            <range source_id="1" start_line="823" end_line="823" start_column="13" end_column="30" covered="no" />
+            <range source_id="1" start_line="824" end_line="824" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="825" end_line="825" start_column="17" end_column="29" covered="no" />
+            <range source_id="1" start_line="828" end_line="830" start_column="13" end_column="57" covered="no" />
+            <range source_id="1" start_line="831" end_line="831" start_column="13" end_column="32" covered="no" />
+            <range source_id="1" start_line="832" end_line="832" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="833" end_line="833" start_column="17" end_column="29" covered="no" />
+            <range source_id="1" start_line="836" end_line="838" start_column="13" end_column="54" covered="no" />
+            <range source_id="1" start_line="839" end_line="839" start_column="13" end_column="29" covered="no" />
+            <range source_id="1" start_line="840" end_line="840" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="841" end_line="841" start_column="17" end_column="29" covered="no" />
+            <range source_id="1" start_line="844" end_line="846" start_column="13" end_column="61" covered="no" />
+            <range source_id="1" start_line="847" end_line="847" start_column="13" end_column="42" covered="no" />
+            <range source_id="1" start_line="848" end_line="848" start_column="13" end_column="51" covered="no" />
+            <range source_id="1" start_line="849" end_line="854" start_column="13" end_column="31" covered="no" />
+            <range source_id="1" start_line="856" end_line="856" start_column="13" end_column="64" covered="no" />
+            <range source_id="1" start_line="857" end_line="857" start_column="13" end_column="24" covered="no" />
+            <range source_id="1" start_line="858" end_line="858" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="859" end_line="859" start_column="17" end_column="89" covered="no" />
+            <range source_id="1" start_line="860" end_line="860" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="862" end_line="862" start_column="13" end_column="38" covered="no" />
+            <range source_id="1" start_line="863" end_line="863" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="864" end_line="864" start_column="17" end_column="81" covered="no" />
+            <range source_id="1" start_line="865" end_line="865" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="865" end_line="865" start_column="35" end_column="45" covered="no" />
+            <range source_id="1" start_line="865" end_line="865" start_column="26" end_column="31" covered="no" />
+            <range source_id="1" start_line="866" end_line="866" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="867" end_line="867" start_column="21" end_column="60" covered="no" />
+            <range source_id="1" start_line="868" end_line="868" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="865" end_line="865" start_column="32" end_column="34" covered="no" />
+            <range source_id="1" start_line="869" end_line="869" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="871" end_line="871" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="872" end_line="872" start_column="17" end_column="102" covered="no" />
+            <range source_id="1" start_line="873" end_line="873" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="875" end_line="877" start_column="13" end_column="63" covered="no" />
+            <range source_id="1" start_line="878" end_line="878" start_column="13" end_column="42" covered="no" />
+            <range source_id="1" start_line="879" end_line="879" start_column="13" end_column="51" covered="no" />
+            <range source_id="1" start_line="882" end_line="882" start_column="13" end_column="57" covered="no" />
+            <range source_id="1" start_line="883" end_line="883" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="884" end_line="884" start_column="17" end_column="93" covered="no" />
+            <range source_id="1" start_line="885" end_line="885" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="887" end_line="887" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="888" end_line="888" start_column="17" end_column="43" covered="no" />
+            <range source_id="1" start_line="889" end_line="893" start_column="17" end_column="36" covered="no" />
+            <range source_id="1" start_line="894" end_line="894" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="894" end_line="894" start_column="38" end_column="43" covered="no" />
+            <range source_id="1" start_line="894" end_line="894" start_column="26" end_column="34" covered="no" />
+            <range source_id="1" start_line="895" end_line="895" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="896" end_line="896" start_column="21" end_column="63" covered="no" />
+            <range source_id="1" start_line="897" end_line="897" start_column="21" end_column="22" covered="no" />
+            <range source_id="1" start_line="898" end_line="898" start_column="25" end_column="81" covered="no" />
+            <range source_id="1" start_line="899" end_line="899" start_column="25" end_column="37" covered="no" />
+            <range source_id="1" start_line="902" end_line="902" start_column="21" end_column="64" covered="no" />
+            <range source_id="1" start_line="903" end_line="903" start_column="21" end_column="22" covered="no" />
+            <range source_id="1" start_line="904" end_line="904" start_column="25" end_column="102" covered="no" />
+            <range source_id="1" start_line="905" end_line="905" start_column="25" end_column="37" covered="no" />
+            <range source_id="1" start_line="908" end_line="908" start_column="21" end_column="53" covered="no" />
+            <range source_id="1" start_line="909" end_line="909" start_column="21" end_column="22" covered="no" />
+            <range source_id="1" start_line="910" end_line="910" start_column="25" end_column="47" covered="no" />
+            <range source_id="1" start_line="911" end_line="911" start_column="21" end_column="22" covered="no" />
+            <range source_id="1" start_line="912" end_line="912" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="894" end_line="894" start_column="35" end_column="37" covered="no" />
+            <range source_id="1" start_line="913" end_line="913" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="915" end_line="922" start_column="13" end_column="15" covered="no" />
+            <range source_id="1" start_line="923" end_line="923" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="16496" token="0x600004c" name="RunTemplatesMenu(GreetingConsoleApp.TemplateRepository)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="23" lines_covered="0" lines_partially_covered="0" lines_not_covered="24">
+          <ranges>
+            <range source_id="1" start_line="926" end_line="926" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="928" end_line="928" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="929" end_line="929" start_column="17" end_column="33" covered="no" />
+            <range source_id="1" start_line="930" end_line="930" start_column="17" end_column="67" covered="no" />
+            <range source_id="1" start_line="931" end_line="931" start_column="17" end_column="62" covered="no" />
+            <range source_id="1" start_line="932" end_line="932" start_column="17" end_column="57" covered="no" />
+            <range source_id="1" start_line="933" end_line="933" start_column="17" end_column="56" covered="no" />
+            <range source_id="1" start_line="934" end_line="934" start_column="17" end_column="47" covered="no" />
+            <range source_id="1" start_line="935" end_line="935" start_column="17" end_column="51" covered="no" />
+            <range source_id="1" start_line="937" end_line="937" start_column="17" end_column="49" covered="no" />
+            <range source_id="1" start_line="938" end_line="938" start_column="17" end_column="37" covered="no" />
+            <range source_id="1" start_line="940" end_line="940" start_column="17" end_column="32" covered="no" />
+            <range source_id="1" start_line="943" end_line="943" start_column="25" end_column="59" covered="no" />
+            <range source_id="1" start_line="944" end_line="944" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="946" end_line="946" start_column="25" end_column="57" covered="no" />
+            <range source_id="1" start_line="947" end_line="947" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="949" end_line="949" start_column="25" end_column="60" covered="no" />
+            <range source_id="1" start_line="950" end_line="950" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="952" end_line="952" start_column="25" end_column="32" covered="no" />
+            <range source_id="1" start_line="954" end_line="954" start_column="25" end_column="62" covered="no" />
+            <range source_id="1" start_line="955" end_line="955" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="957" end_line="957" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="927" end_line="927" start_column="13" end_column="25" covered="no" />
+            <range source_id="1" start_line="958" end_line="958" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="16708" token="0x600004d" name="ShowTemplates(GreetingConsoleApp.TemplateRepository)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="31" lines_covered="0" lines_partially_covered="0" lines_not_covered="16">
+          <ranges>
+            <range source_id="1" start_line="961" end_line="961" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="962" end_line="962" start_column="13" end_column="63" covered="no" />
+            <range source_id="1" start_line="963" end_line="963" start_column="13" end_column="38" covered="no" />
+            <range source_id="1" start_line="964" end_line="964" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="965" end_line="965" start_column="17" end_column="52" covered="no" />
+            <range source_id="1" start_line="966" end_line="966" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="969" end_line="969" start_column="13" end_column="20" covered="no" />
+            <range source_id="1" start_line="969" end_line="969" start_column="38" end_column="47" covered="no" />
+            <range source_id="1" start_line="969" end_line="969" start_column="22" end_column="34" covered="no" />
+            <range source_id="1" start_line="970" end_line="970" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="971" end_line="971" start_column="17" end_column="57" covered="no" />
+            <range source_id="1" start_line="972" end_line="972" start_column="17" end_column="64" covered="no" />
+            <range source_id="1" start_line="973" end_line="973" start_column="17" end_column="64" covered="no" />
+            <range source_id="1" start_line="974" end_line="974" start_column="17" end_column="86" covered="no" />
+            <range source_id="1" start_line="975" end_line="975" start_column="17" end_column="76" covered="no" />
+            <range source_id="1" start_line="976" end_line="976" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="969" end_line="969" start_column="35" end_column="37" covered="no" />
+            <range source_id="1" start_line="978" end_line="978" start_column="13" end_column="28" covered="no" />
+            <range source_id="1" start_line="979" end_line="979" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="16964" token="0x600004e" name="AddTemplate(GreetingConsoleApp.TemplateRepository)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="46" lines_covered="0" lines_partially_covered="0" lines_not_covered="40">
+          <ranges>
+            <range source_id="1" start_line="982" end_line="982" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="983" end_line="983" start_column="13" end_column="61" covered="no" />
+            <range source_id="1" start_line="984" end_line="984" start_column="13" end_column="89" covered="no" />
+            <range source_id="1" start_line="986" end_line="986" start_column="13" end_column="68" covered="no" />
+            <range source_id="1" start_line="987" end_line="987" start_column="13" end_column="30" covered="no" />
+            <range source_id="1" start_line="988" end_line="988" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="989" end_line="989" start_column="17" end_column="54" covered="no" />
+            <range source_id="1" start_line="990" end_line="990" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="993" end_line="993" start_column="13" end_column="70" covered="no" />
+            <range source_id="1" start_line="994" end_line="994" start_column="13" end_column="32" covered="no" />
+            <range source_id="1" start_line="995" end_line="995" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="996" end_line="996" start_column="17" end_column="54" covered="no" />
+            <range source_id="1" start_line="997" end_line="997" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1000" end_line="1000" start_column="13" end_column="65" covered="no" />
+            <range source_id="1" start_line="1001" end_line="1001" start_column="13" end_column="66" covered="no" />
+            <range source_id="1" start_line="1002" end_line="1002" start_column="13" end_column="50" covered="no" />
+            <range source_id="1" start_line="1003" end_line="1003" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1004" end_line="1004" start_column="17" end_column="54" covered="no" />
+            <range source_id="1" start_line="1005" end_line="1005" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1008" end_line="1008" start_column="13" end_column="33" covered="no" />
+            <range source_id="1" start_line="1009" end_line="1009" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1010" end_line="1010" start_column="17" end_column="89" covered="no" />
+            <range source_id="1" start_line="1011" end_line="1011" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1014" end_line="1014" start_column="13" end_column="61" covered="no" />
+            <range source_id="1" start_line="1015" end_line="1015" start_column="13" end_column="51" covered="no" />
+            <range source_id="1" start_line="1016" end_line="1016" start_column="13" end_column="57" covered="no" />
+            <range source_id="1" start_line="1017" end_line="1017" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1018" end_line="1018" start_column="17" end_column="38" covered="no" />
+            <range source_id="1" start_line="1019" end_line="1019" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1021" end_line="1028" start_column="13" end_column="15" covered="no" />
+            <range source_id="1" start_line="1030" end_line="1030" start_column="13" end_column="63" covered="no" />
+            <range source_id="1" start_line="1031" end_line="1031" start_column="13" end_column="65" covered="no" />
+            <range source_id="1" start_line="1032" end_line="1032" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="17364" token="0x600004f" name="DeleteTemplate(GreetingConsoleApp.TemplateRepository)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="23" lines_covered="0" lines_partially_covered="0" lines_not_covered="21">
+          <ranges>
+            <range source_id="1" start_line="1035" end_line="1035" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1036" end_line="1036" start_column="13" end_column="64" covered="no" />
+            <range source_id="1" start_line="1037" end_line="1037" start_column="13" end_column="63" covered="no" />
+            <range source_id="1" start_line="1038" end_line="1038" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1039" end_line="1039" start_column="17" end_column="50" covered="no" />
+            <range source_id="1" start_line="1040" end_line="1040" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1043" end_line="1043" start_column="13" end_column="63" covered="no" />
+            <range source_id="1" start_line="1044" end_line="1044" start_column="13" end_column="34" covered="no" />
+            <range source_id="1" start_line="1045" end_line="1045" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1046" end_line="1046" start_column="17" end_column="51" covered="no" />
+            <range source_id="1" start_line="1047" end_line="1047" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1050" end_line="1050" start_column="13" end_column="59" covered="no" />
+            <range source_id="1" start_line="1051" end_line="1051" start_column="13" end_column="47" covered="no" />
+            <range source_id="1" start_line="1052" end_line="1052" start_column="13" end_column="46" covered="no" />
+            <range source_id="1" start_line="1053" end_line="1053" start_column="13" end_column="82" covered="no" />
+            <range source_id="1" start_line="1054" end_line="1054" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1055" end_line="1055" start_column="17" end_column="52" covered="no" />
+            <range source_id="1" start_line="1056" end_line="1056" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1059" end_line="1059" start_column="13" end_column="51" covered="no" />
+            <range source_id="1" start_line="1060" end_line="1060" start_column="13" end_column="44" covered="no" />
+            <range source_id="1" start_line="1061" end_line="1061" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="17548" token="0x6000050" name="GenerateGreetingFlow(GreetingConsoleApp.ContactRepository, GreetingConsoleApp.GreetingGenerator)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="38" lines_covered="0" lines_partially_covered="0" lines_not_covered="32">
+          <ranges>
+            <range source_id="1" start_line="1064" end_line="1064" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1065" end_line="1065" start_column="13" end_column="61" covered="no" />
+            <range source_id="1" start_line="1066" end_line="1066" start_column="13" end_column="36" covered="no" />
+            <range source_id="1" start_line="1067" end_line="1067" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1068" end_line="1068" start_column="17" end_column="72" covered="no" />
+            <range source_id="1" start_line="1069" end_line="1069" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1072" end_line="1072" start_column="13" end_column="52" covered="no" />
+            <range source_id="1" start_line="1073" end_line="1073" start_column="13" end_column="20" covered="no" />
+            <range source_id="1" start_line="1073" end_line="1073" start_column="36" end_column="43" covered="no" />
+            <range source_id="1" start_line="1073" end_line="1073" start_column="22" end_column="32" covered="no" />
+            <range source_id="1" start_line="1074" end_line="1074" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1075" end_line="1075" start_column="17" end_column="66" covered="no" />
+            <range source_id="1" start_line="1076" end_line="1076" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1073" end_line="1073" start_column="33" end_column="35" covered="no" />
+            <range source_id="1" start_line="1078" end_line="1078" start_column="13" end_column="44" covered="no" />
+            <range source_id="1" start_line="1079" end_line="1079" start_column="13" end_column="63" covered="no" />
+            <range source_id="1" start_line="1080" end_line="1080" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1081" end_line="1081" start_column="17" end_column="50" covered="no" />
+            <range source_id="1" start_line="1082" end_line="1082" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1085" end_line="1085" start_column="13" end_column="66" covered="no" />
+            <range source_id="1" start_line="1086" end_line="1086" start_column="13" end_column="40" covered="no" />
+            <range source_id="1" start_line="1087" end_line="1087" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1088" end_line="1088" start_column="17" end_column="52" covered="no" />
+            <range source_id="1" start_line="1089" end_line="1089" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1092" end_line="1092" start_column="13" end_column="75" covered="no" />
+            <range source_id="1" start_line="1093" end_line="1093" start_column="13" end_column="35" covered="no" />
+            <range source_id="1" start_line="1094" end_line="1094" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1095" end_line="1095" start_column="17" end_column="52" covered="no" />
+            <range source_id="1" start_line="1096" end_line="1096" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1099" end_line="1099" start_column="13" end_column="80" covered="no" />
+            <range source_id="1" start_line="1100" end_line="1100" start_column="13" end_column="33" covered="no" />
+            <range source_id="1" start_line="1101" end_line="1101" start_column="13" end_column="52" covered="no" />
+            <range source_id="1" start_line="1102" end_line="1102" start_column="13" end_column="39" covered="no" />
+            <range source_id="1" start_line="1103" end_line="1103" start_column="13" end_column="28" covered="no" />
+            <range source_id="1" start_line="1104" end_line="1104" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="17868" token="0x6000051" name="ShowHistoryMenu(GreetingConsoleApp.ContactRepository, GreetingConsoleApp.GreetingHistory)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="20" lines_covered="0" lines_partially_covered="0" lines_not_covered="21">
+          <ranges>
+            <range source_id="1" start_line="1107" end_line="1107" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1109" end_line="1109" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1110" end_line="1110" start_column="17" end_column="33" covered="no" />
+            <range source_id="1" start_line="1111" end_line="1111" start_column="17" end_column="67" covered="no" />
+            <range source_id="1" start_line="1112" end_line="1112" start_column="17" end_column="62" covered="no" />
+            <range source_id="1" start_line="1113" end_line="1113" start_column="17" end_column="70" covered="no" />
+            <range source_id="1" start_line="1114" end_line="1114" start_column="17" end_column="47" covered="no" />
+            <range source_id="1" start_line="1115" end_line="1115" start_column="17" end_column="51" covered="no" />
+            <range source_id="1" start_line="1117" end_line="1117" start_column="17" end_column="49" covered="no" />
+            <range source_id="1" start_line="1118" end_line="1118" start_column="17" end_column="37" covered="no" />
+            <range source_id="1" start_line="1120" end_line="1120" start_column="17" end_column="32" covered="no" />
+            <range source_id="1" start_line="1123" end_line="1123" start_column="25" end_column="68" covered="no" />
+            <range source_id="1" start_line="1124" end_line="1124" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="1126" end_line="1126" start_column="25" end_column="71" covered="no" />
+            <range source_id="1" start_line="1127" end_line="1127" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="1129" end_line="1129" start_column="25" end_column="32" covered="no" />
+            <range source_id="1" start_line="1131" end_line="1131" start_column="25" end_column="62" covered="no" />
+            <range source_id="1" start_line="1132" end_line="1132" start_column="25" end_column="31" covered="no" />
+            <range source_id="1" start_line="1134" end_line="1134" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1108" end_line="1108" start_column="13" end_column="25" covered="no" />
+            <range source_id="1" start_line="1135" end_line="1135" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="18052" token="0x6000052" name="ShowAllHistory(GreetingConsoleApp.ContactRepository, GreetingConsoleApp.GreetingHistory)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="31" lines_covered="0" lines_partially_covered="0" lines_not_covered="16">
+          <ranges>
+            <range source_id="1" start_line="1138" end_line="1138" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1139" end_line="1139" start_column="13" end_column="51" covered="no" />
+            <range source_id="1" start_line="1140" end_line="1140" start_column="13" end_column="36" covered="no" />
+            <range source_id="1" start_line="1141" end_line="1141" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1142" end_line="1142" start_column="17" end_column="48" covered="no" />
+            <range source_id="1" start_line="1143" end_line="1143" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1146" end_line="1146" start_column="13" end_column="20" covered="no" />
+            <range source_id="1" start_line="1146" end_line="1146" start_column="36" end_column="43" covered="no" />
+            <range source_id="1" start_line="1146" end_line="1146" start_column="22" end_column="32" covered="no" />
+            <range source_id="1" start_line="1147" end_line="1147" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1148" end_line="1148" start_column="17" end_column="75" covered="no" />
+            <range source_id="1" start_line="1149" end_line="1149" start_column="17" end_column="74" covered="no" />
+            <range source_id="1" start_line="1150" end_line="1150" start_column="17" end_column="110" covered="no" />
+            <range source_id="1" start_line="1151" end_line="1151" start_column="17" end_column="56" covered="no" />
+            <range source_id="1" start_line="1152" end_line="1152" start_column="17" end_column="56" covered="no" />
+            <range source_id="1" start_line="1153" end_line="1153" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1146" end_line="1146" start_column="33" end_column="35" covered="no" />
+            <range source_id="1" start_line="1155" end_line="1155" start_column="13" end_column="28" covered="no" />
+            <range source_id="1" start_line="1156" end_line="1156" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="18292" token="0x6000053" name="ShowPersonHistory(GreetingConsoleApp.ContactRepository, GreetingConsoleApp.GreetingHistory)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="52" lines_covered="0" lines_partially_covered="0" lines_not_covered="34">
+          <ranges>
+            <range source_id="1" start_line="1159" end_line="1159" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1160" end_line="1160" start_column="13" end_column="61" covered="no" />
+            <range source_id="1" start_line="1161" end_line="1161" start_column="13" end_column="36" covered="no" />
+            <range source_id="1" start_line="1162" end_line="1162" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1163" end_line="1163" start_column="17" end_column="48" covered="no" />
+            <range source_id="1" start_line="1164" end_line="1164" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1167" end_line="1167" start_column="13" end_column="20" covered="no" />
+            <range source_id="1" start_line="1167" end_line="1167" start_column="36" end_column="43" covered="no" />
+            <range source_id="1" start_line="1167" end_line="1167" start_column="22" end_column="32" covered="no" />
+            <range source_id="1" start_line="1168" end_line="1168" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1169" end_line="1169" start_column="17" end_column="66" covered="no" />
+            <range source_id="1" start_line="1170" end_line="1170" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1167" end_line="1167" start_column="33" end_column="35" covered="no" />
+            <range source_id="1" start_line="1172" end_line="1172" start_column="13" end_column="52" covered="no" />
+            <range source_id="1" start_line="1173" end_line="1173" start_column="13" end_column="63" covered="no" />
+            <range source_id="1" start_line="1174" end_line="1174" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1175" end_line="1175" start_column="17" end_column="50" covered="no" />
+            <range source_id="1" start_line="1176" end_line="1176" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1179" end_line="1179" start_column="13" end_column="66" covered="no" />
+            <range source_id="1" start_line="1180" end_line="1180" start_column="13" end_column="40" covered="no" />
+            <range source_id="1" start_line="1181" end_line="1181" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1182" end_line="1182" start_column="17" end_column="52" covered="no" />
+            <range source_id="1" start_line="1183" end_line="1183" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1186" end_line="1186" start_column="13" end_column="59" covered="no" />
+            <range source_id="1" start_line="1187" end_line="1187" start_column="13" end_column="36" covered="no" />
+            <range source_id="1" start_line="1188" end_line="1188" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1189" end_line="1189" start_column="17" end_column="70" covered="no" />
+            <range source_id="1" start_line="1190" end_line="1190" start_column="17" end_column="24" covered="no" />
+            <range source_id="1" start_line="1193" end_line="1193" start_column="13" end_column="70" covered="no" />
+            <range source_id="1" start_line="1194" end_line="1194" start_column="13" end_column="20" covered="no" />
+            <range source_id="1" start_line="1194" end_line="1194" start_column="36" end_column="43" covered="no" />
+            <range source_id="1" start_line="1194" end_line="1194" start_column="22" end_column="32" covered="no" />
+            <range source_id="1" start_line="1195" end_line="1195" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1196" end_line="1196" start_column="17" end_column="95" covered="no" />
+            <range source_id="1" start_line="1197" end_line="1197" start_column="17" end_column="56" covered="no" />
+            <range source_id="1" start_line="1198" end_line="1198" start_column="17" end_column="56" covered="no" />
+            <range source_id="1" start_line="1199" end_line="1199" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1194" end_line="1194" start_column="33" end_column="35" covered="no" />
+            <range source_id="1" start_line="1201" end_line="1201" start_column="13" end_column="28" covered="no" />
+            <range source_id="1" start_line="1202" end_line="1202" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="18720" token="0x6000054" name="ReadNonEmptyString(string, string)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="17" lines_covered="0" lines_partially_covered="0" lines_not_covered="14">
+          <ranges>
+            <range source_id="1" start_line="1205" end_line="1205" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1207" end_line="1207" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1208" end_line="1208" start_column="17" end_column="39" covered="no" />
+            <range source_id="1" start_line="1209" end_line="1209" start_column="17" end_column="48" covered="no" />
+            <range source_id="1" start_line="1211" end_line="1211" start_column="17" end_column="78" covered="no" />
+            <range source_id="1" start_line="1212" end_line="1212" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1213" end_line="1213" start_column="21" end_column="41" covered="no" />
+            <range source_id="1" start_line="1216" end_line="1216" start_column="17" end_column="55" covered="no" />
+            <range source_id="1" start_line="1217" end_line="1217" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1218" end_line="1218" start_column="21" end_column="41" covered="no" />
+            <range source_id="1" start_line="1221" end_line="1221" start_column="17" end_column="69" covered="no" />
+            <range source_id="1" start_line="1222" end_line="1222" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1206" end_line="1206" start_column="13" end_column="25" covered="no" />
+            <range source_id="1" start_line="1223" end_line="1223" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="18816" token="0x6000055" name="ReadGender(string, string)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="27" lines_covered="0" lines_partially_covered="0" lines_not_covered="25">
+          <ranges>
+            <range source_id="1" start_line="1226" end_line="1226" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1228" end_line="1228" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1229" end_line="1229" start_column="17" end_column="39" covered="no" />
+            <range source_id="1" start_line="1230" end_line="1230" start_column="17" end_column="48" covered="no" />
+            <range source_id="1" start_line="1232" end_line="1232" start_column="17" end_column="78" covered="no" />
+            <range source_id="1" start_line="1233" end_line="1233" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1234" end_line="1234" start_column="21" end_column="41" covered="no" />
+            <range source_id="1" start_line="1237" end_line="1237" start_column="17" end_column="54" covered="no" />
+            <range source_id="1" start_line="1238" end_line="1238" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1239" end_line="1239" start_column="21" end_column="68" covered="no" />
+            <range source_id="1" start_line="1240" end_line="1240" start_column="21" end_column="30" covered="no" />
+            <range source_id="1" start_line="1243" end_line="1243" start_column="17" end_column="38" covered="no" />
+            <range source_id="1" start_line="1244" end_line="1244" start_column="17" end_column="78" covered="no" />
+            <range source_id="1" start_line="1245" end_line="1245" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1246" end_line="1246" start_column="21" end_column="35" covered="no" />
+            <range source_id="1" start_line="1249" end_line="1249" start_column="17" end_column="80" covered="no" />
+            <range source_id="1" start_line="1250" end_line="1250" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1251" end_line="1251" start_column="21" end_column="37" covered="no" />
+            <range source_id="1" start_line="1254" end_line="1254" start_column="17" end_column="77" covered="no" />
+            <range source_id="1" start_line="1255" end_line="1255" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1256" end_line="1256" start_column="21" end_column="34" covered="no" />
+            <range source_id="1" start_line="1259" end_line="1259" start_column="17" end_column="78" covered="no" />
+            <range source_id="1" start_line="1260" end_line="1260" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1227" end_line="1227" start_column="13" end_column="25" covered="no" />
+            <range source_id="1" start_line="1261" end_line="1261" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="19012" token="0x6000056" name="ReadAge(string, System.Nullable&lt;int&gt;)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="26" lines_covered="0" lines_partially_covered="0" lines_not_covered="18">
+          <ranges>
+            <range source_id="1" start_line="1264" end_line="1264" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1266" end_line="1266" start_column="13" end_column="14" covered="no" />
+            <range source_id="1" start_line="1267" end_line="1267" start_column="17" end_column="39" covered="no" />
+            <range source_id="1" start_line="1268" end_line="1268" start_column="17" end_column="48" covered="no" />
+            <range source_id="1" start_line="1270" end_line="1270" start_column="17" end_column="79" covered="no" />
+            <range source_id="1" start_line="1271" end_line="1271" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1272" end_line="1272" start_column="21" end_column="47" covered="no" />
+            <range source_id="1" start_line="1275" end_line="1275" start_column="17" end_column="55" covered="no" />
+            <range source_id="1" start_line="1276" end_line="1276" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1277" end_line="1277" start_column="21" end_column="76" covered="no" />
+            <range source_id="1" start_line="1278" end_line="1278" start_column="21" end_column="30" covered="no" />
+            <range source_id="1" start_line="1281" end_line="1281" start_column="17" end_column="42" covered="no" />
+            <range source_id="1" start_line="1282" end_line="1282" start_column="17" end_column="18" covered="no" />
+            <range source_id="1" start_line="1283" end_line="1283" start_column="21" end_column="87" covered="no" />
+            <range source_id="1" start_line="1284" end_line="1284" start_column="21" end_column="30" covered="no" />
+            <range source_id="1" start_line="1287" end_line="1287" start_column="17" end_column="28" covered="no" />
+            <range source_id="1" start_line="1265" end_line="1265" start_column="13" end_column="25" covered="no" />
+            <range source_id="1" start_line="1289" end_line="1289" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="19161" token="0x6000057" name="PrintMessage(string)" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="4" lines_covered="0" lines_partially_covered="0" lines_not_covered="5">
+          <ranges>
+            <range source_id="1" start_line="1292" end_line="1292" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1293" end_line="1293" start_column="13" end_column="33" covered="no" />
+            <range source_id="1" start_line="1294" end_line="1294" start_column="13" end_column="40" covered="no" />
+            <range source_id="1" start_line="1295" end_line="1295" start_column="13" end_column="28" covered="no" />
+            <range source_id="1" start_line="1296" end_line="1296" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="19183" token="0x6000058" name="WaitForEnter()" namespace="GreetingConsoleApp" type_name="Program" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="4" lines_covered="0" lines_partially_covered="0" lines_not_covered="5">
+          <ranges>
+            <range source_id="1" start_line="1299" end_line="1299" start_column="9" end_column="10" covered="no" />
+            <range source_id="1" start_line="1300" end_line="1300" start_column="13" end_column="33" covered="no" />
+            <range source_id="1" start_line="1301" end_line="1301" start_column="13" end_column="69" covered="no" />
+            <range source_id="1" start_line="1302" end_line="1302" start_column="13" end_column="32" covered="no" />
+            <range source_id="1" start_line="1303" end_line="1303" start_column="9" end_column="10" covered="no" />
+          </ranges>
+        </function>
+        <function id="19230" token="0x600005b" name="&lt;AddPerson&gt;b__2_0(string)" namespace="GreetingConsoleApp" type_name="ContactRepository.&lt;&gt;c" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="134" end_line="134" start_column="61" end_column="90" covered="yes" />
+          </ranges>
+        </function>
+        <function id="19241" token="0x600005c" name="&lt;AddPerson&gt;b__2_1(string)" namespace="GreetingConsoleApp" type_name="ContactRepository.&lt;&gt;c" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="134" end_line="134" start_column="104" end_column="112" covered="yes" />
+          </ranges>
+        </function>
+        <function id="19249" token="0x600005d" name="&lt;UpdatePerson&gt;b__3_0(string)" namespace="GreetingConsoleApp" type_name="ContactRepository.&lt;&gt;c" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="179" end_line="179" start_column="61" end_column="90" covered="yes" />
+          </ranges>
+        </function>
+        <function id="19260" token="0x600005e" name="&lt;UpdatePerson&gt;b__3_1(string)" namespace="GreetingConsoleApp" type_name="ContactRepository.&lt;&gt;c" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="179" end_line="179" start_column="104" end_column="112" covered="yes" />
+          </ranges>
+        </function>
+        <function id="19268" token="0x600005f" name="&lt;GetFriends&gt;b__8_0(int)" namespace="GreetingConsoleApp" type_name="ContactRepository.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="1" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="316" end_line="316" start_column="41" end_column="42" covered="no" />
+          </ranges>
+        </function>
+        <function id="19280" token="0x6000061" name="&lt;GetTemplate&gt;b__0(GreetingConsoleApp.GreetingTemplate)" namespace="GreetingConsoleApp" type_name="TemplateRepository.&lt;&gt;c__DisplayClass5_0" block_coverage="100.00" line_coverage="100.00" blocks_covered="2" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="425" end_line="425" start_column="55" end_column="65" covered="yes" />
+          </ranges>
+        </function>
+        <function id="19317" token="0x6000064" name="&lt;FilterTemplates&gt;b__4_1(GreetingConsoleApp.GreetingTemplate)" namespace="GreetingConsoleApp" type_name="GreetingGenerator.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="616" end_line="616" start_column="31" end_column="35" covered="no" />
+          </ranges>
+        </function>
+        <function id="19336" token="0x6000066" name="&lt;FilterTemplates&gt;b__0(GreetingConsoleApp.GreetingTemplate)" namespace="GreetingConsoleApp" type_name="GreetingGenerator.&lt;&gt;c__DisplayClass4_0" block_coverage="95.83" line_coverage="0.00" blocks_covered="23" blocks_not_covered="1" lines_covered="0" lines_partially_covered="6" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="610" end_line="615" start_column="21" end_column="108" covered="partial" />
+          </ranges>
+        </function>
+        <function id="19531" token="0x6000068" name="&lt;FilterTemplates&gt;b__2(string)" namespace="GreetingConsoleApp" type_name="GreetingGenerator.&lt;&gt;c__DisplayClass4_1" block_coverage="100.00" line_coverage="100.00" blocks_covered="3" blocks_not_covered="0" lines_covered="1" lines_partially_covered="0" lines_not_covered="0">
+          <ranges>
+            <range source_id="1" start_line="615" end_line="615" start_column="46" end_column="106" covered="yes" />
+          </ranges>
+        </function>
+        <function id="19572" token="0x600006b" name="&lt;ReadPersonFields&gt;b__7_0(string)" namespace="GreetingConsoleApp" type_name="Program.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="851" end_line="851" start_column="34" end_column="42" covered="no" />
+          </ranges>
+        </function>
+        <function id="19580" token="0x600006c" name="&lt;ReadPersonFields&gt;b__7_1(string)" namespace="GreetingConsoleApp" type_name="Program.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="852" end_line="852" start_column="33" end_column="45" covered="no" />
+          </ranges>
+        </function>
+        <function id="19591" token="0x600006d" name="&lt;ReadPersonFields&gt;b__7_3(string)" namespace="GreetingConsoleApp" type_name="Program.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="891" end_line="891" start_column="38" end_column="46" covered="no" />
+          </ranges>
+        </function>
+        <function id="19599" token="0x600006e" name="&lt;ReadPersonFields&gt;b__7_4(string)" namespace="GreetingConsoleApp" type_name="Program.&lt;&gt;c" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="892" end_line="892" start_column="37" end_column="49" covered="no" />
+          </ranges>
+        </function>
+        <function id="19619" token="0x6000070" name="&lt;ReadPersonFields&gt;b__2(GreetingConsoleApp.Person)" namespace="GreetingConsoleApp" type_name="Program.&lt;&gt;c__DisplayClass7_0" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="3" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="859" end_line="859" start_column="52" end_column="78" covered="no" />
+          </ranges>
+        </function>
+        <function id="19652" token="0x6000072" name="&lt;ReadPersonFields&gt;b__5(GreetingConsoleApp.Person)" namespace="GreetingConsoleApp" type_name="Program.&lt;&gt;c__DisplayClass7_1" block_coverage="0.00" line_coverage="0.00" blocks_covered="0" blocks_not_covered="2" lines_covered="0" lines_partially_covered="0" lines_not_covered="1">
+          <ranges>
+            <range source_id="1" start_line="902" end_line="902" start_column="46" end_column="62" covered="no" />
+          </ranges>
+        </function>
+      </functions>
+      <source_files>
+        <source_file id="1" path="Z:\Desktop\УЧЕБА\miet\КВыполнению\Долги\Конструирование программного обеспечения\Lab2\Lab2\Program.cs" />
+      </source_files>
+      <skipped_functions />
+    </module>
+  </modules>
+  <skipped_modules>
+    <skipped_module name="sqlitepclraw.batteries_v2.dll" path="sqlitepclraw.batteries_v2.dll" reason="path_is_excluded" />
+    <skipped_module name="testhost.dll" path="testhost.dll" reason="path_is_excluded" />
+    <skipped_module name="system.private.datacontractserialization.dll" path="system.private.datacontractserialization.dll" reason="path_is_excluded" />
+    <skipped_module name="system.linq.expressions.dll" path="system.linq.expressions.dll" reason="path_is_excluded" />
+    <skipped_module name="system.console.dll" path="system.console.dll" reason="path_is_excluded" />
+    <skipped_module name="system.core.dll" path="system.core.dll" reason="path_is_excluded" />
+    <skipped_module name="mstestadapter.platformservices.dll" path="mstestadapter.platformservices.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.dll" path="system.runtime.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.extensions.dll" path="system.runtime.extensions.dll" reason="path_is_excluded" />
+    <skipped_module name="system.data.dll" path="system.data.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.intrinsics.dll" path="system.runtime.intrinsics.dll" reason="path_is_excluded" />
+    <skipped_module name="sqlitepclraw.provider.e_sqlite3.dll" path="sqlitepclraw.provider.e_sqlite3.dll" reason="path_is_excluded" />
+    <skipped_module name="mstest.testframework.extensions.dll" path="mstest.testframework.extensions.dll" reason="path_is_excluded" />
+    <skipped_module name="system.threading.dll" path="system.threading.dll" reason="path_is_excluded" />
+    <skipped_module name="system.numerics.vectors.dll" path="system.numerics.vectors.dll" reason="path_is_excluded" />
+    <skipped_module name="netstandard.dll" path="netstandard.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.numerics.dll" path="system.runtime.numerics.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.testplatform.communicationutilities.dll" path="microsoft.testplatform.communicationutilities.dll" reason="path_is_excluded" />
+    <skipped_module name="system.memory.dll" path="system.memory.dll" reason="path_is_excluded" />
+    <skipped_module name="system.componentmodel.typeconverter.dll" path="system.componentmodel.typeconverter.dll" reason="path_is_excluded" />
+    <skipped_module name="mstest.testframework.dll" path="mstest.testframework.dll" reason="path_is_excluded" />
+    <skipped_module name="system.diagnostics.debug.dll" path="system.diagnostics.debug.dll" reason="path_is_excluded" />
+    <skipped_module name="system.collections.nongeneric.dll" path="system.collections.nongeneric.dll" reason="path_is_excluded" />
+    <skipped_module name="system.diagnostics.process.dll" path="system.diagnostics.process.dll" reason="path_is_excluded" />
+    <skipped_module name="sqlitepclraw.core.dll" path="sqlitepclraw.core.dll" reason="path_is_excluded" />
+    <skipped_module name="system.collections.immutable.dll" path="system.collections.immutable.dll" reason="path_is_excluded" />
+    <skipped_module name="system.private.corelib.dll" path="system.private.corelib.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.serialization.primitives.dll" path="system.runtime.serialization.primitives.dll" reason="path_is_excluded" />
+    <skipped_module name="system.private.uri.dll" path="system.private.uri.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.serialization.json.dll" path="system.runtime.serialization.json.dll" reason="path_is_excluded" />
+    <skipped_module name="system.reflection.primitives.dll" path="system.reflection.primitives.dll" reason="path_is_excluded" />
+    <skipped_module name="system.reflection.emit.ilgeneration.dll" path="system.reflection.emit.ilgeneration.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.win32.primitives.dll" path="microsoft.win32.primitives.dll" reason="path_is_excluded" />
+    <skipped_module name="system.net.primitives.dll" path="system.net.primitives.dll" reason="path_is_excluded" />
+    <skipped_module name="system.data.common.dll" path="system.data.common.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.visualstudio.testplatform.common.dll" path="microsoft.visualstudio.testplatform.common.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.testplatform.platformabstractions.dll" path="microsoft.testplatform.platformabstractions.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.loader.dll" path="system.runtime.loader.dll" reason="path_is_excluded" />
+    <skipped_module name="system.linq.dll" path="system.linq.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.serialization.xml.dll" path="system.runtime.serialization.xml.dll" reason="path_is_excluded" />
+    <skipped_module name="system.diagnostics.tracing.dll" path="system.diagnostics.tracing.dll" reason="path_is_excluded" />
+    <skipped_module name="system.componentmodel.primitives.dll" path="system.componentmodel.primitives.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.data.sqlite.dll" path="microsoft.data.sqlite.dll" reason="path_is_excluded" />
+    <skipped_module name="mstest.testadapter.dll" path="mstest.testadapter.dll" reason="path_is_excluded" />
+    <skipped_module name="system.private.xml.dll" path="system.private.xml.dll" reason="path_is_excluded" />
+    <skipped_module name="system.componentmodel.dll" path="system.componentmodel.dll" reason="path_is_excluded" />
+    <skipped_module name="system.reflection.emit.lightweight.dll" path="system.reflection.emit.lightweight.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.visualstudio.testplatform.common.resources.dll" path="microsoft.visualstudio.testplatform.common.resources.dll" reason="path_is_excluded" />
+    <skipped_module name="mstestadapter.platformservices.resources.dll" path="mstestadapter.platformservices.resources.dll" reason="path_is_excluded" />
+    <skipped_module name="system.threading.thread.dll" path="system.threading.thread.dll" reason="path_is_excluded" />
+    <skipped_module name="system.threading.overlapped.dll" path="system.threading.overlapped.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.testplatform.crossplatengine.dll" path="microsoft.testplatform.crossplatengine.dll" reason="path_is_excluded" />
+    <skipped_module name="system.objectmodel.dll" path="system.objectmodel.dll" reason="path_is_excluded" />
+    <skipped_module name="system.io.memorymappedfiles.dll" path="system.io.memorymappedfiles.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.visualstudio.testplatform.objectmodel.resources.dll" path="microsoft.visualstudio.testplatform.objectmodel.resources.dll" reason="path_is_excluded" />
+    <skipped_module name="mscorlib.dll" path="mscorlib.dll" reason="path_is_excluded" />
+    <skipped_module name="system.diagnostics.tracesource.dll" path="system.diagnostics.tracesource.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.visualstudio.testplatform.objectmodel.dll" path="microsoft.visualstudio.testplatform.objectmodel.dll" reason="path_is_excluded" />
+    <skipped_module name="system.diagnostics.textwritertracelistener.dll" path="system.diagnostics.textwritertracelistener.dll" reason="path_is_excluded" />
+    <skipped_module name="system.text.regularexpressions.dll" path="system.text.regularexpressions.dll" reason="path_is_excluded" />
+    <skipped_module name="system.xml.xdocument.dll" path="system.xml.xdocument.dll" reason="path_is_excluded" />
+    <skipped_module name="system.reflection.metadata.dll" path="system.reflection.metadata.dll" reason="path_is_excluded" />
+    <skipped_module name="microsoft.testplatform.coreutilities.dll" path="microsoft.testplatform.coreutilities.dll" reason="path_is_excluded" />
+    <skipped_module name="newtonsoft.json.dll" path="newtonsoft.json.dll" reason="path_is_excluded" />
+    <skipped_module name="system.xml.readerwriter.dll" path="system.xml.readerwriter.dll" reason="path_is_excluded" />
+    <skipped_module name="system.threading.threadpool.dll" path="system.threading.threadpool.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.serialization.formatters.dll" path="system.runtime.serialization.formatters.dll" reason="path_is_excluded" />
+    <skipped_module name="system.collections.dll" path="system.collections.dll" reason="path_is_excluded" />
+    <skipped_module name="system.private.xml.linq.dll" path="system.private.xml.linq.dll" reason="path_is_excluded" />
+    <skipped_module name="system.runtime.interopservices.dll" path="system.runtime.interopservices.dll" reason="path_is_excluded" />
+    <skipped_module name="system.text.encoding.extensions.dll" path="system.text.encoding.extensions.dll" reason="path_is_excluded" />
+    <skipped_module name="system.collections.concurrent.dll" path="system.collections.concurrent.dll" reason="path_is_excluded" />
+    <skipped_module name="system.diagnostics.diagnosticsource.dll" path="system.diagnostics.diagnosticsource.dll" reason="path_is_excluded" />
+    <skipped_module name="system.net.sockets.dll" path="system.net.sockets.dll" reason="path_is_excluded" />
+  </skipped_modules>
+</results>
